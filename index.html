@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="script.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="caixa">
+    <h1 id="titulo">Calculadora de Conversão</h1>
+
+    <input type="number" id="num" placeholder="Digite a temperatura"><br>
+
+    <div class="grupo">
+      <label for="numeros">De:</label><br>
+      <select id="numeros">
+        <option value="C">Celsius</option>
+        <option value="F">Fahrenheit</option>
+        <option value="K">Kelvin</option>
+      </select>
+    </div>
+
+    <div class="grupo">
+      <label for="numeros1">Para:</label><br>
+      <select id="numeros1">
+        <option value="A">Celsius</option>
+        <option value="B">Fahrenheit</option>
+        <option value="D">Kelvin</option>
+      </select>
+    </div>
+
+    <button id="botao" type="button" onclick="clique()">Calcular</button>
+
+    <h2 id="exib"></h2>
+    <p>-Não é possivel converter para mesma unidade</p>
+    <p>-Selecione duas unidades diferentes</p>
+    <p>Pedro Ribeiro Deziderio - 1ºDS</p>
+  </div>
+</body>
+</html>

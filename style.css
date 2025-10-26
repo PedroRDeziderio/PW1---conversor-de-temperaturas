@@ -1,0 +1,54 @@
+body {
+  background-color: #2f3633;
+  font-family: Arial, sans-serif;
+  color: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh; 
+  margin: 0;
+}
+
+#caixa {
+  background-color: #c5cdda;
+  color: #2f3633;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  width: 350px;
+}
+
+#titulo {
+  color: #00bfff;
+  margin-bottom: 20px;
+}
+
+#num, #numeros, #numeros1 {
+  width: 80%;
+  padding: 8px;
+  margin: 8px 0;
+  border: 1px solid #829585;
+  border-radius: 8px;
+}
+
+#botao {
+  background-color: #00bfff;
+  color: #ffffff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#botao:hover {
+  background-color: #829585;
+  color: #2f3633;
+}
+
+#exib {
+  margin-top: 20px;
+  font-weight: bold;
+  color: #2f3633;
+}
